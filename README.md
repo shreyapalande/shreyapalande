@@ -126,40 +126,18 @@ reliable software and AI-powered applications.
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="900">
-      <a href="https://github.com/shreyapalande/Incident-Triage-Service">
-        <strong>Incident Triage Service</strong>
-      </a>
-      <br/><br/>
-      AI-powered incident classification and automated alert routing with evaluation and observability.
-      <br/><br/>
-      <sub>🔵 TypeScript · React · Express · PostgreSQL · Docker</sub>
-    </td>
-  </tr>
+<div align="center">
 
-  <tr>
-    <td>
-      <a href="https://github.com/shreyapalande/agent-corp">
-        <strong>AgentCorp</strong>
-      </a>
-      <br/><br/>
-      LLM-powered research workflows with evaluation, confidence scoring and execution tracing.
-      <br/><br/>
-      <sub>🟡 Python · LangGraph · LangSmith</sub>
-    </td>
-  </tr>
+  <a href="https://github.com/shreyapalande/Incident-Triage-Service">
+    <img src="./assets/incident-triage.svg" width="85%" alt="Incident Triage Service"/>
+  </a>
 
-  <tr>
-    <td>
-      <a href="https://github.com/shreyapalande/ClinicalAI">
-        <strong>ClinicalAI</strong>
-      </a>
-      <br/><br/>
-      AI-powered clinical documentation and MCP-based information retrieval.
-      <br/><br/>
-      <sub>🟡 Python · FastAPI · PostgreSQL · MCP</sub>
-    </td>
-  </tr>
-</table>
+  <a href="https://github.com/shreyapalande/agent-corp">
+    <img src="./assets/agentcorp.svg" width="85%" alt="AgentCorp"/>
+  </a>
+
+  <a href="https://github.com/shreyapalande/ClinicalAI">
+    <img src="./assets/clinicalai.svg" width="85%" alt="ClinicalAI"/>
+  </a>
+
+</div>
