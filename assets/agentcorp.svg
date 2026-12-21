@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 136">
+  <rect x=".5" y=".5" width="759" height="135" rx="9"
+        fill="#F7F4FC" stroke="#D9CDEA"/>
+
+  <rect x="1" y="10" width="5" height="116" rx="2"
+        fill="#8465AC"/>
+
+  <g font-family="Arial, sans-serif">
+
+    <text x="25" y="35" font-size="19" font-weight="600"
+          fill="#49336A">
+      AgentCorp
+    </text>
+
+    <text x="25" y="65" font-size="14" fill="#40374E">
+      LLM-powered research workflows with grounding evaluation,
+    </text>
+
+    <text x="25" y="85" font-size="14" fill="#40374E">
+      confidence scoring and execution tracing.
+    </text>
+
+    <line x1="25" y1="101" x2="735" y2="101"
+          stroke="#E3D9EF"/>
+
+    <circle cx="30" cy="118" r="4" fill="#8465AC"/>
+
+    <text x="42" y="122" font-size="11.5" fill="#72578E">
+      Python · LangGraph · LangSmith
+    </text>
+
+  </g>
+
+  <path d="M714 24H727V37 M727 24L713 38"
+        stroke="#8465AC" stroke-width="1.6"
+        fill="none" stroke-linecap="round"/>
+</svg>
